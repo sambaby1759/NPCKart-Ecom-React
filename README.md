@@ -1,16 +1,80 @@
-# React + Vite
+# NPCkart
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+NPCkart is a modern, high-performance e-commerce platform designed to provide a seamless shopping experience. Built with a React frontend and an Express backend, it offers robust features for product discovery, order management, and secure transactions.
 
-Currently, two official plugins are available:
+## Technologies Used
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Frontend
+- React 19: Core UI framework
+- Vite: Build tool and development server
+- React Router 7: Client-side routing
+- Lucide React: Vector iconography
+- CSS3: Custom styling for a premium user interface
 
-## React Compiler
+### Backend
+- Express 5: Web framework for Node.js
+- CORS: Cross-Origin Resource Sharing middleware
+- Node.js: Runtime environment
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Key Features
+- Dynamic Product Catalog: Browse and search for products with ease.
+- Integrated Shopping Cart: Add, remove, and manage items in your cart.
+- Secure Checkout: Streamlined multi-step checkout process.
+- Order Tracking: Real-time status updates for placed orders.
+- User Profile: Manage personal information and view order history.
+- Wishlist: Save favorite items for future purchase.
 
-## Expanding the ESLint configuration
+## Project Structure
+```text
+NPCkart/
+├── backend/            # Express server and data persistence
+│   ├── server.js       # Main server entry point
+│   └── users.json      # User data storage
+├── src/                # React application source code
+│   ├── components/     # Reusable UI components
+│   ├── pages/          # Page-level components
+│   └── data/           # Static data and mock assets
+├── public/             # Static public assets
+└── package.json        # Frontend dependencies and scripts
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting Started
+
+### Prerequisites
+- Node.js (v18 or higher)
+- npm or yarn
+
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone [repository-url]
+   ```
+
+2. Install dependencies for the frontend:
+   ```bash
+   npm install
+   ```
+
+3. Install dependencies for the backend:
+   ```bash
+   cd backend
+   npm install
+   cd ..
+   ```
+
+### Running the Application
+
+1. Start the backend server:
+   ```bash
+   cd backend
+   node server.js
+   ```
+
+2. Start the frontend development server:
+   ```bash
+   # In a new terminal window
+   npm run dev
+   ```
+
+The application will be available at the address provided in your terminal (typically http://localhost:5173).
